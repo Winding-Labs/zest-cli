@@ -1,35 +1,35 @@
 {
-  "version": "2.5.1",
+  "version": "2.5.2",
   "repo": "Winding-Labs/zest-cli",
   "assets": {
     "darwin-arm64": {
-      "compressed_size": 40395612,
+      "compressed_size": 40396128,
       "file": "zest-darwin-arm64.gz",
-      "sha256": "31eee007d2f267767f6b6dfd35b555ef5c7a437f57c626a6b172dd5ed8fb2f2f",
+      "sha256": "64a37460fb336efb1b52551fdfc92255f7ad67cc8e5c1fd43d45c817e9710732",
       "size": 90761730
     },
     "darwin-x64": {
-      "compressed_size": 43521362,
+      "compressed_size": 43521831,
       "file": "zest-darwin-x64.gz",
-      "sha256": "0086d6be9b7c02c6a555eba720020171bc84bf14fad0a13786c0310c5ece5a90",
+      "sha256": "4e53a0548ab8eed3ee8a36179883188d2914b503fdc9e9effd9be7609c0677b1",
       "size": 99840304
     },
     "linux-arm64": {
-      "compressed_size": 51073711,
+      "compressed_size": 51074274,
       "file": "zest-linux-arm64.gz",
-      "sha256": "0e96a8f4481c31298dea7680840e62af9de44b13ad89aeb2e255cfdaf64599b6",
+      "sha256": "3cd6fbbbfdf71cb0a8232e2867d32957c8983406dcb0312e0d57ec85f9baa13b",
       "size": 110873592
     },
     "linux-x64": {
-      "compressed_size": 51354836,
+      "compressed_size": 51355526,
       "file": "zest-linux-x64.gz",
-      "sha256": "5cbcfb2c43257576317487f57aa3a0559f1a3161098102248abfca8e7353345d",
+      "sha256": "a316d61b3c88bb5aa813814e07a1d258eb10898e3b389e29beec9456ce26bf45",
       "size": 110811312
     },
     "win-x64": {
-      "compressed_size": 54607149,
+      "compressed_size": 54607687,
       "file": "zest-win-x64.exe.zip",
-      "sha256": "96f583128fe63109e87f95273e91ecda27c78f990e9286886e1e3c4fabca2f68",
+      "sha256": "537dcb82adc2dd8eabf07fc1798da462950dd5bdfe5f4d22dcd2d2cb2950f61a",
       "size": 116971520
     }
   }
